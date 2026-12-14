@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root {
+  --primary-navy: #101D32;
+  --deep-navy: #0B1425;
+  --secondary-navy: #172A43;
+  --accent-blue: #3979C9;
+  --accent-blue-bright: #5B96E0;
+  --light-bg: #F4F6F8;
+  --white: #FFFFFF;
+  --slate: #657386;
+  --dark-text: #182438;
+  --border: #E1E6ED;
+}
+
+.font-heading {
+  font-family: var(--font-jakarta), "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background-color: var(--white);
+  color: var(--dark-text);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.02em;
+}
+
+/* Glassmorphism UI System */
+.glass-nav-scrolled {
+  background: rgba(11, 20, 37, 0.86);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 12px 36px -12px rgba(11, 20, 37, 0.45);
+}
+
+.glass-panel-dark {
+  background: linear-gradient(135deg, rgba(23, 42, 67, 0.72), rgba(11, 20, 37, 0.84));
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 24px 60px -15px rgba(0, 0, 0, 0.45), inset 0 1px 0 0 rgba(255, 255, 255, 0.12);
+}
+
+.glass-panel-light {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(225, 230, 237, 0.85);
+  box-shadow: 0 20px 44px -16px rgba(16, 29, 50, 0.12), inset 0 1px 0 0 rgba(255, 255, 255, 0.9);
+}
+
+.architectural-grid {
+  background-image:
+    linear-gradient(to right, rgba(57, 121, 201, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(57, 121, 201, 0.08) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.architectural-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(16, 29, 50, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 29, 50, 0.04) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
